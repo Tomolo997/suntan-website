@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Privacy Policy — SunTan</title>
+<meta name="description" content="How SunTan collects, uses and protects your data." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700;9..144,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --sun100: #FFF3E0; --sun500: #FFA726; --sun600: #FB8C00; --sun700: #EF6C00;
+    --coral500: #FF6B6B; --mint500: #43A047;
+    --sand100: #FAF6EF; --sand200: #F0E8D8;
+    --ink900: #1A1207; --ink800: #2D2010; --ink700: #3E3020;
+    --ink600: #5A4A38; --ink500: #7A6A55; --ink400: #9A8A75;
+    --ink200: #D5CCBE; --ink100: #E8E2D8;
+    --bg: #FAF7F2; --card: #fff; --card-border: rgba(0,0,0,0.04);
+    --r-md: 16px; --r-lg: 24px; --r-full: 999px;
+    --grad-sunset: linear-gradient(135deg, #FFB74D 0%, #FF8A65 50%, #EF5350 100%);
+    --grad-gold: linear-gradient(135deg, #FFD54F 0%, #FFB74D 100%);
+    --shadow-sm: 0 1px 2px rgba(26,18,7,0.04), 0 1px 1px rgba(26,18,7,0.02);
+    --shadow-md: 0 4px 6px rgba(26,18,7,0.06), 0 2px 2px rgba(26,18,7,0.03);
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: 'DM Sans', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    color: var(--ink800); background: var(--bg);
+    -webkit-font-smoothing: antialiased; line-height: 1.6; font-size: 16px;
+  }
+  a { color: var(--sun700); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .container { width: 100%; max-width: 820px; margin: 0 auto; padding: 0 24px; }
+  .container.wide { max-width: 1180px; }
+
+  /* Nav */
+  .nav {
+    position: sticky; top: 0; z-index: 50;
+    backdrop-filter: saturate(180%) blur(16px);
+    -webkit-backdrop-filter: saturate(180%) blur(16px);
+    background: rgba(250,247,242,0.72);
+    border-bottom: 1px solid rgba(26,18,7,0.06);
+  }
+  .nav-row { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+  .brand { display: flex; align-items: center; gap: 10px;
+    font-family: 'Fraunces', serif; font-weight: 800; font-size: 22px;
+    color: var(--ink900); letter-spacing: -0.01em; }
+  .brand-mark { width: 32px; height: 32px; border-radius: 999px;
+    background: var(--grad-gold); box-shadow: 0 0 0 4px rgba(255,213,79,0.25);
+    display: grid; place-items: center; }
+  .brand-mark::after { content: ""; width: 14px; height: 14px; border-radius: 999px;
+    background: #FFA726; box-shadow: 0 0 0 3px #fff inset; }
+  .nav-back { font-size: 14px; color: var(--ink500); display: inline-flex; align-items: center; gap: 6px; }
+  .nav-back:hover { color: var(--ink900); text-decoration: none; }
+
+  /* Header */
+  .doc-head {
+    padding: 72px 0 40px;
+    background: linear-gradient(180deg, var(--bg) 0%, #FFF3E0 100%);
+    border-bottom: 1px solid rgba(26,18,7,0.05);
+    position: relative;
+    overflow: hidden;
+  }
+  .doc-head::after {
+    content: "";
+    position: absolute;
+    width: 380px; height: 380px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(255,167,38,0.18), transparent 65%);
+    top: -160px; right: -100px;
+    pointer-events: none;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 600; letter-spacing: 1.4px;
+    text-transform: uppercase; color: var(--sun700); display: block; margin-bottom: 14px;
+  }
+  .doc-head h1 {
+    font-family: 'Fraunces', serif;
+    font-size: clamp(38px, 5vw, 56px);
+    color: var(--ink900); font-weight: 700; letter-spacing: -0.02em;
+    line-height: 1.05; margin: 0 0 12px;
+  }
+  .meta { color: var(--ink500); font-size: 14px; margin: 0; }
+
+  /* Body */
+  article {
+    padding: 56px 0 80px;
+  }
+  article h2 {
+    font-family: 'Fraunces', serif;
+    font-size: 26px; font-weight: 700; color: var(--ink900);
+    letter-spacing: -0.01em; margin: 48px 0 12px;
+    scroll-margin-top: 96px;
+  }
+  article h3 {
+    font-family: 'Fraunces', serif;
+    font-size: 20px; font-weight: 600; color: var(--ink900);
+    letter-spacing: -0.005em; margin: 28px 0 8px;
+  }
+  article p, article li { color: var(--ink700); font-size: 16px; }
+  article ul { padding-left: 22px; }
+  article li { margin-bottom: 6px; }
+  article strong { color: var(--ink900); }
+
+  .toc {
+    background: var(--card);
+    border: 1px solid var(--card-border);
+    border-radius: var(--r-lg);
+    padding: 24px 28px;
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 40px;
+  }
+  .toc h4 {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px; letter-spacing: 1.4px; text-transform: uppercase;
+    color: var(--ink400); margin: 0 0 12px; font-weight: 600;
+  }
+  .toc ol {
+    margin: 0; padding-left: 20px;
+    columns: 2; column-gap: 32px;
+  }
+  .toc ol li { margin-bottom: 6px; font-size: 14px; }
+  .toc a { color: var(--ink700); }
+  @media (max-width: 640px) { .toc ol { columns: 1; } }
+
+  .callout {
+    border-radius: var(--r-md);
+    background: var(--sun100);
+    border: 1px solid rgba(239,108,0,0.15);
+    padding: 18px 20px;
+    margin: 24px 0;
+    font-size: 15px;
+    color: var(--ink800);
+  }
+  .callout strong { color: var(--sun700); }
+
+  table {
+    width: 100%; border-collapse: collapse; margin: 18px 0;
+    font-size: 14px; background: var(--card);
+    border: 1px solid var(--card-border);
+    border-radius: var(--r-md); overflow: hidden;
+    box-shadow: var(--shadow-sm);
+  }
+  th, td { text-align: left; padding: 12px 16px; vertical-align: top; }
+  th {
+    font-size: 12px; letter-spacing: 1.2px; text-transform: uppercase;
+    color: var(--ink500); background: var(--sand100); font-weight: 600;
+  }
+  tr + tr td { border-top: 1px solid var(--ink100); }
+  td:first-child { font-weight: 600; color: var(--ink900); width: 28%; }
+
+  /* Footer */
+  footer {
+    padding: 40px 0; color: var(--ink500); font-size: 14px;
+    border-top: 1px solid rgba(26,18,7,0.06);
+  }
+  .foot-row {
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px;
+  }
+  .foot-row a { color: var(--ink600); margin-right: 16px; }
+  .foot-row a:hover { color: var(--ink900); text-decoration: none; }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="container wide nav-row">
+    <a class="brand" href="index.html">
+      <span class="brand-mark"></span>
+      SunTan
+    </a>
+    <a class="nav-back" href="index.html">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+      Back to home
+    </a>
+  </div>
+</header>
+
+<section class="doc-head">
+  <div class="container">
+    <span class="eyebrow">Legal</span>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective date: 28 April 2026 · Last updated: 28 April 2026</p>
+  </div>
+</section>
+
+<article>
+  <div class="container">
+
+    <p>This Privacy Policy explains how <strong>SunTan</strong> ("SunTan", "we", "us") collects, uses and protects information when you use the SunTan mobile application and related services (the "App"). We designed SunTan to be useful with as little personal data as possible. If anything below is unclear, email us at <a href="mailto:tomazovsenjak7@gmail.com">tomazovsenjak7@gmail.com</a>.</p>
+
+    <div class="callout">
+      <strong>The short version:</strong> we collect only what we need to coach you safely in the sun. We do not sell your data, and most of your sensitive information (skin type, sessions, goals) lives on your device or in your private iCloud.
+    </div>
+
+    <div class="toc">
+      <h4>Contents</h4>
+      <ol>
+        <li><a href="#who">Who we are</a></li>
+        <li><a href="#what">Data we collect</a></li>
+        <li><a href="#why">How we use data</a></li>
+        <li><a href="#legal">Legal basis (GDPR)</a></li>
+        <li><a href="#share">Sharing &amp; processors</a></li>
+        <li><a href="#retain">Retention</a></li>
+        <li><a href="#rights">Your rights</a></li>
+        <li><a href="#security">Security</a></li>
+        <li><a href="#children">Children</a></li>
+        <li><a href="#intl">International transfers</a></li>
+        <li><a href="#changes">Changes</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ol>
+    </div>
+
+    <h2 id="who">1. Who we are</h2>
+    <p>SunTan is operated by Tomaz Ovsenjak sp. ("we"), based in Ljubljana, Slovenia. For privacy questions you can contact us at <a href="mailto:tomazovsenjak7@gmail.com">tomazovsenjak7@gmail.com</a>.</p>
+
+    <h2 id="what">2. Data we collect</h2>
+    <p>We try to collect as little personal data as possible. Categories of data and where they live:</p>
+
+    <table>
+      <thead>
+        <tr><th>Category</th><th>Examples</th><th>Where it lives</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Profile</td>
+          <td>Skin type, shade goal, optional name, age range</td>
+          <td>On your device &amp; your private iCloud</td>
+        </tr>
+        <tr>
+          <td>Location</td>
+          <td>Approximate location to fetch the right UV index and weather</td>
+          <td>Sent to weather provider; not stored on our servers</td>
+        </tr>
+        <tr>
+          <td>Health-adjacent</td>
+          <td>Tanning sessions, exposure time, vitamin-D estimates</td>
+          <td>On your device; optionally written to Apple Health with your permission</td>
+        </tr>
+        <tr>
+          <td>Device &amp; usage</td>
+          <td>App version, crash logs, anonymous feature usage</td>
+          <td>Apple analytics &amp; our error monitoring (aggregated)</td>
+        </tr>
+        <tr>
+          <td>Subscription</td>
+          <td>Purchase status, transaction ID</td>
+          <td>Apple in-app purchase &amp; RevenueCat (our processor)</td>
+        </tr>
+        <tr>
+          <td>Support</td>
+          <td>Email address, message content if you contact us</td>
+          <td>Our email provider</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>We do not collect contacts, photos, microphone, calendar, browsing history, or precise advertising identifiers. We do not use your data to build advertising profiles.</p>
+
+    <h2 id="why">3. How we use data</h2>
+    <ul>
+      <li><strong>Run the App.</strong> Calculate safe-exposure windows, build routines, send local notifications, show the UV forecast for your area.</li>
+      <li><strong>Improve quality.</strong> Diagnose crashes and understand which features are useful (in aggregate, never identifying you personally).</li>
+      <li><strong>Manage subscriptions.</strong> Verify and restore purchases through Apple.</li>
+      <li><strong>Customer support.</strong> Reply to your email and resolve problems.</li>
+      <li><strong>Legal compliance.</strong> Comply with applicable laws and respond to lawful requests.</li>
+    </ul>
+
+    <h2 id="legal">4. Legal basis (GDPR)</h2>
+    <p>If you are in the European Economic Area, the United Kingdom or Switzerland, our legal basis for processing depends on the purpose:</p>
+    <ul>
+      <li><strong>Contract</strong> — to provide the App you asked us to provide.</li>
+      <li><strong>Legitimate interest</strong> — to keep the App secure, understand aggregate usage and prevent abuse.</li>
+      <li><strong>Consent</strong> — for optional integrations like Apple Health, location and push notifications. You can withdraw consent any time in iOS Settings.</li>
+      <li><strong>Legal obligation</strong> — when we must keep certain records (e.g. tax, payments).</li>
+    </ul>
+
+    <h2 id="share">5. Sharing &amp; processors</h2>
+    <p>We do not sell personal data. We share limited data with vetted service providers who process it only on our instructions:</p>
+    <ul>
+      <li><strong>Apple</strong> — App Store, in-app purchases, push notifications, App Analytics, iCloud (when you opt in).</li>
+      <li><strong>RevenueCat</strong> — subscription management.</li>
+      <li><strong>Sentry</strong> — crash and error monitoring (no personal content; stack traces only).</li>
+      <li><strong>OpenWeather / national meteorological services</strong> — to fetch UV and weather for your approximate location.</li>
+      <li><strong>Email provider</strong> — to receive and reply to your support emails.</li>
+    </ul>
+    <p>We may also disclose information when required by law, to protect our rights, or in connection with a corporate transaction (with notice where feasible).</p>
+
+    <h2 id="retain">6. Retention</h2>
+    <ul>
+      <li><strong>On-device data</strong> stays as long as the app is installed; you can delete it any time from Settings → Reset.</li>
+      <li><strong>Crash and aggregate analytics</strong> are kept up to 13 months in pseudonymous form.</li>
+      <li><strong>Subscription records</strong> are retained as long as required by tax and accounting law.</li>
+      <li><strong>Support emails</strong> are kept for up to 24 months after the last reply.</li>
+    </ul>
+
+    <h2 id="rights">7. Your rights</h2>
+    <p>Depending on where you live, you may have rights to access, correct, delete or export your data, to object to or restrict certain processing, and to lodge a complaint with a data-protection authority. To exercise these rights, email <a href="mailto:tomazovsenjak7@gmail.com">tomazovsenjak7@gmail.com</a>. Most data lives on your device — you can delete it instantly from Settings → Reset, or by removing the App.</p>
+    <p>California residents have additional rights under the CCPA/CPRA, including the right to know and the right to delete. We do not "sell" or "share" personal information as those terms are defined under California law.</p>
+
+    <h2 id="security">8. Security</h2>
+    <p>We use TLS in transit, hardened cloud infrastructure, and the principle of least privilege. No system is perfectly secure, but we work hard to protect your data and will notify you of any incident that legally requires notification.</p>
+
+    <h2 id="children">9. Children</h2>
+    <p>SunTan is not directed to children under 13 (or the equivalent minimum age in your jurisdiction). We do not knowingly collect personal information from children. If you believe a child has provided us with personal data, contact us and we will delete it.</p>
+
+    <h2 id="intl">10. International transfers</h2>
+    <p>Some of our processors are based outside the EEA/UK. Where required, we rely on the European Commission's Standard Contractual Clauses (or equivalent) to safeguard transfers.</p>
+
+    <h2 id="changes">11. Changes to this policy</h2>
+    <p>We may update this Privacy Policy from time to time. We will update the "Last updated" date above and, where the change is material, notify you in-app or by email before it takes effect.</p>
+
+    <h2 id="contact">12. Contact</h2>
+    <p>Tomaz Ovsenjak sp.<br/>
+    Ljubljana, Slovenia<br/>
+    <a href="mailto:tomazovsenjak7@gmail.com">tomazovsenjak7@gmail.com</a></p>
+
+  </div>
+</article>
+
+<footer>
+  <div class="container wide foot-row">
+    <span>© 2026 SunTan</span>
+    <div>
+      <a href="index.html">Home</a>
+      <a href="terms.html">Terms</a>
+      <a href="support.html">Support</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Terms of Service — SunTan</title>
+<meta name="description" content="The terms that govern your use of the SunTan app." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700;9..144,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --sun100: #FFF3E0; --sun500: #FFA726; --sun600: #FB8C00; --sun700: #EF6C00;
+    --coral500: #FF6B6B; --mint500: #43A047;
+    --sand100: #FAF6EF; --sand200: #F0E8D8;
+    --ink900: #1A1207; --ink800: #2D2010; --ink700: #3E3020;
+    --ink600: #5A4A38; --ink500: #7A6A55; --ink400: #9A8A75;
+    --ink200: #D5CCBE; --ink100: #E8E2D8;
+    --bg: #FAF7F2; --card: #fff; --card-border: rgba(0,0,0,0.04);
+    --r-md: 16px; --r-lg: 24px;
+    --grad-gold: linear-gradient(135deg, #FFD54F 0%, #FFB74D 100%);
+    --shadow-sm: 0 1px 2px rgba(26,18,7,0.04), 0 1px 1px rgba(26,18,7,0.02);
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: 'DM Sans', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    color: var(--ink800); background: var(--bg);
+    -webkit-font-smoothing: antialiased; line-height: 1.6; font-size: 16px;
+  }
+  a { color: var(--sun700); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .container { width: 100%; max-width: 820px; margin: 0 auto; padding: 0 24px; }
+  .container.wide { max-width: 1180px; }
+
+  .nav {
+    position: sticky; top: 0; z-index: 50;
+    backdrop-filter: saturate(180%) blur(16px);
+    -webkit-backdrop-filter: saturate(180%) blur(16px);
+    background: rgba(250,247,242,0.72);
+    border-bottom: 1px solid rgba(26,18,7,0.06);
+  }
+  .nav-row { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+  .brand { display: flex; align-items: center; gap: 10px;
+    font-family: 'Fraunces', serif; font-weight: 800; font-size: 22px;
+    color: var(--ink900); letter-spacing: -0.01em; }
+  .brand-mark { width: 32px; height: 32px; border-radius: 999px;
+    background: var(--grad-gold); box-shadow: 0 0 0 4px rgba(255,213,79,0.25);
+    display: grid; place-items: center; }
+  .brand-mark::after { content: ""; width: 14px; height: 14px; border-radius: 999px;
+    background: #FFA726; box-shadow: 0 0 0 3px #fff inset; }
+  .nav-back { font-size: 14px; color: var(--ink500); display: inline-flex; align-items: center; gap: 6px; }
+  .nav-back:hover { color: var(--ink900); text-decoration: none; }
+
+  .doc-head {
+    padding: 72px 0 40px;
+    background: linear-gradient(180deg, var(--bg) 0%, #FFF3E0 100%);
+    border-bottom: 1px solid rgba(26,18,7,0.05);
+    position: relative; overflow: hidden;
+  }
+  .doc-head::after {
+    content: ""; position: absolute;
+    width: 380px; height: 380px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(255,167,38,0.18), transparent 65%);
+    top: -160px; right: -100px; pointer-events: none;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 600; letter-spacing: 1.4px;
+    text-transform: uppercase; color: var(--sun700); display: block; margin-bottom: 14px;
+  }
+  .doc-head h1 {
+    font-family: 'Fraunces', serif;
+    font-size: clamp(38px, 5vw, 56px);
+    color: var(--ink900); font-weight: 700; letter-spacing: -0.02em;
+    line-height: 1.05; margin: 0 0 12px;
+  }
+  .meta { color: var(--ink500); font-size: 14px; margin: 0; }
+
+  article { padding: 56px 0 80px; }
+  article h2 {
+    font-family: 'Fraunces', serif;
+    font-size: 26px; font-weight: 700; color: var(--ink900);
+    letter-spacing: -0.01em; margin: 48px 0 12px;
+    scroll-margin-top: 96px;
+  }
+  article p, article li { color: var(--ink700); font-size: 16px; }
+  article ul { padding-left: 22px; }
+  article li { margin-bottom: 6px; }
+  article strong { color: var(--ink900); }
+
+  .toc {
+    background: var(--card);
+    border: 1px solid var(--card-border);
+    border-radius: var(--r-lg);
+    padding: 24px 28px;
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 40px;
+  }
+  .toc h4 {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px; letter-spacing: 1.4px; text-transform: uppercase;
+    color: var(--ink400); margin: 0 0 12px; font-weight: 600;
+  }
+  .toc ol { margin: 0; padding-left: 20px; columns: 2; column-gap: 32px; }
+  .toc ol li { margin-bottom: 6px; font-size: 14px; }
+  .toc a { color: var(--ink700); }
+  @media (max-width: 640px) { .toc ol { columns: 1; } }
+
+  .callout {
+    border-radius: var(--r-md);
+    background: #FBE9E7;
+    border: 1px solid rgba(198,40,40,0.18);
+    padding: 18px 20px; margin: 24px 0;
+    font-size: 15px; color: #6E2A28;
+  }
+  .callout strong { color: #C62828; }
+
+  footer {
+    padding: 40px 0; color: var(--ink500); font-size: 14px;
+    border-top: 1px solid rgba(26,18,7,0.06);
+  }
+  .foot-row {
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px;
+  }
+  .foot-row a { color: var(--ink600); margin-right: 16px; }
+  .foot-row a:hover { color: var(--ink900); text-decoration: none; }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="container wide nav-row">
+    <a class="brand" href="index.html">
+      <span class="brand-mark"></span>
+      SunTan
+    </a>
+    <a class="nav-back" href="index.html">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+      Back to home
+    </a>
+  </div>
+</header>
+
+<section class="doc-head">
+  <div class="container">
+    <span class="eyebrow">Legal</span>
+    <h1>Terms of Service</h1>
+    <p class="meta">Effective date: 28 April 2026 · Last updated: 28 April 2026</p>
+  </div>
+</section>
+
+<article>
+  <div class="container">
+
+    <p>These Terms of Service ("<strong>Terms</strong>") form a binding agreement between you and <strong>Tomaz Ovsenjak sp.</strong> ("<strong>SunTan</strong>", "we", "us"). By downloading, installing or using the SunTan mobile application or any related services (the "<strong>App</strong>"), you agree to these Terms. If you do not agree, do not use the App.</p>
+
+    <div class="callout">
+      <strong>Important — not medical advice.</strong> SunTan is a wellness and lifestyle tool. It is not a medical device and does not diagnose, prevent or treat any condition, including sunburn, skin cancer or vitamin D deficiency. Always consult a qualified healthcare professional and continue to use sunscreen.
+    </div>
+
+    <div class="toc">
+      <h4>Contents</h4>
+      <ol>
+        <li><a href="#eligibility">Eligibility</a></li>
+        <li><a href="#account">Your account</a></li>
+        <li><a href="#license">License to use</a></li>
+        <li><a href="#use">Acceptable use</a></li>
+        <li><a href="#health">Health disclaimer</a></li>
+        <li><a href="#sub">Subscriptions &amp; payments</a></li>
+        <li><a href="#cancel">Cancellations &amp; refunds</a></li>
+        <li><a href="#ip">Intellectual property</a></li>
+        <li><a href="#third">Third-party services</a></li>
+        <li><a href="#warranty">Warranty disclaimer</a></li>
+        <li><a href="#liability">Limitation of liability</a></li>
+        <li><a href="#indemnify">Indemnification</a></li>
+        <li><a href="#term">Termination</a></li>
+        <li><a href="#changes">Changes to the App or Terms</a></li>
+        <li><a href="#law">Governing law &amp; disputes</a></li>
+        <li><a href="#apple">Apple-specific terms</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ol>
+    </div>
+
+    <h2 id="eligibility">1. Eligibility</h2>
+    <p>You must be at least 13 years old (or the age of digital consent in your country) to use the App. If you are under 18, you confirm that a parent or legal guardian has reviewed and accepted these Terms on your behalf.</p>
+
+    <h2 id="account">2. Your account</h2>
+    <p>Most of SunTan works without an account. If you create one, you are responsible for keeping your credentials secure and for all activity under your account. Notify us at <a href="mailto:tomazovsenjak7@gmail.com">tomazovsenjak7@gmail.com</a> if you suspect unauthorised use.</p>
+
+    <h2 id="license">3. License to use</h2>
+    <p>Subject to these Terms, we grant you a personal, non-transferable, non-exclusive, revocable license to install and use the App on devices you own or control, for your personal, non-commercial use.</p>
+
+    <h2 id="use">4. Acceptable use</h2>
+    <p>You agree not to:</p>
+    <ul>
+      <li>copy, modify, reverse-engineer, decompile or create derivative works of the App except to the extent permitted by law;</li>
+      <li>use the App for any unlawful, harmful or fraudulent purpose;</li>
+      <li>interfere with or disrupt the App, its servers or networks;</li>
+      <li>scrape, harvest or otherwise extract data from the App in bulk;</li>
+      <li>misrepresent SunTan's capabilities or use the App to give medical advice to others.</li>
+    </ul>
+
+    <h2 id="health">5. Health disclaimer</h2>
+    <p>SunTan provides general information based on publicly available UV data and your self-reported skin type. It is not a substitute for professional medical advice, diagnosis or treatment. UV exposure increases the risk of skin damage and skin cancer. Always:</p>
+    <ul>
+      <li>use a broad-spectrum sunscreen of appropriate SPF;</li>
+      <li>follow the guidance of your dermatologist or physician;</li>
+      <li>avoid prolonged exposure during peak UV hours;</li>
+      <li>seek medical care if you experience burning, blistering or unusual changes to your skin.</li>
+    </ul>
+    <p>You use the App at your own risk and remain solely responsible for decisions about sun exposure.</p>
+
+    <h2 id="sub">6. Subscriptions &amp; payments</h2>
+    <p>SunTan offers optional paid subscriptions ("<strong>SunTan Pro</strong>") billed through the Apple App Store. By starting a subscription:</p>
+    <ul>
+      <li><strong>Auto-renewal.</strong> Subscriptions automatically renew at the end of each billing period at the then-current price unless cancelled at least 24 hours before the renewal date.</li>
+      <li><strong>Billing.</strong> Your Apple ID account will be charged at confirmation of purchase and at each renewal.</li>
+      <li><strong>Free trial.</strong> If a free trial is offered, any unused portion is forfeited when you purchase a subscription.</li>
+      <li><strong>Price changes.</strong> We may change prices for future billing periods. We will give you reasonable notice and the option to cancel before the change takes effect.</li>
+    </ul>
+
+    <h2 id="cancel">7. Cancellations &amp; refunds</h2>
+    <p>You can manage and cancel your subscription any time in <em>Settings → Apple ID → Subscriptions</em> on your device. Refund requests are handled by Apple under its <a href="https://support.apple.com/HT204084" rel="noopener" target="_blank">refund policy</a>; we do not process refunds directly. Where you have a statutory right of withdrawal (for example, under EU consumer law), you may exercise it as set out by Apple at the point of purchase.</p>
+
+    <h2 id="ip">8. Intellectual property</h2>
+    <p>The App, including its design, code, content and trademarks, is owned by SunTan or its licensors and is protected by intellectual-property law. Nothing in these Terms transfers any rights to you other than the limited license in section 3.</p>
+
+    <h2 id="third">9. Third-party services</h2>
+    <p>The App relies on third-party services (e.g. Apple, weather data providers, RevenueCat). Their terms and privacy policies apply to your use of those services. We are not responsible for third-party content or availability.</p>
+
+    <h2 id="warranty">10. Warranty disclaimer</h2>
+    <p>The App is provided <strong>"as is"</strong> and <strong>"as available"</strong>, without warranties of any kind, express or implied, including merchantability, fitness for a particular purpose, accuracy, reliability and non-infringement. We do not warrant that UV data, forecasts or recommendations will be accurate, uninterrupted or error-free.</p>
+
+    <h2 id="liability">11. Limitation of liability</h2>
+    <p>To the maximum extent permitted by law, SunTan and its officers, employees and agents will not be liable for any indirect, incidental, special, consequential or punitive damages, or for any loss of profits, data, goodwill or skin health, arising out of or in connection with your use of the App. Our aggregate liability for any claim relating to the App is limited to the greater of (a) the amount you paid us in the 12 months before the claim or (b) EUR 50.</p>
+    <p>Some jurisdictions do not allow these limitations; in those cases, our liability is limited to the smallest extent permitted by law. Nothing in these Terms excludes liability that cannot be excluded by law.</p>
+
+    <h2 id="indemnify">12. Indemnification</h2>
+    <p>You agree to defend, indemnify and hold harmless SunTan from any claims, damages, liabilities and expenses (including reasonable legal fees) arising out of your breach of these Terms or misuse of the App.</p>
+
+    <h2 id="term">13. Termination</h2>
+    <p>You may stop using the App and uninstall it at any time. We may suspend or terminate your access if you breach these Terms or if continued provision becomes impractical. Sections that by their nature should survive termination (IP, disclaimers, liability, governing law) will survive.</p>
+
+    <h2 id="changes">14. Changes to the App or Terms</h2>
+    <p>We may update the App and these Terms from time to time. Material changes will be communicated in-app or via email at least 14 days before they take effect. Continued use of the App after changes take effect constitutes acceptance of the updated Terms.</p>
+
+    <h2 id="law">15. Governing law &amp; disputes</h2>
+    <p>These Terms are governed by the laws of Slovenia, without regard to conflict-of-laws rules. Disputes will be brought before the competent courts of Ljubljana, Slovenia, except where mandatory consumer-protection law gives you the right to bring proceedings in your country of residence.</p>
+
+    <h2 id="apple">16. Apple-specific terms</h2>
+    <p>The following applies if you obtained the App from the Apple App Store:</p>
+    <ul>
+      <li>These Terms are between you and SunTan, not Apple. SunTan, not Apple, is solely responsible for the App and its content.</li>
+      <li>The license granted to you is limited to use on Apple-branded products that you own or control, as permitted by the Apple Media Services Terms.</li>
+      <li>Apple has no obligation to provide maintenance or support for the App.</li>
+      <li>If the App fails to conform to any applicable warranty, you may notify Apple, who may refund the purchase price; to the maximum extent permitted by law, Apple has no other warranty obligation.</li>
+      <li>Apple is not responsible for product claims, including product-liability, consumer-protection and intellectual-property claims.</li>
+      <li>You confirm you are not located in a country subject to a US-government embargo or designated as a "terrorist supporting" country, and you are not on any US-government list of prohibited or restricted parties.</li>
+      <li>Apple and its subsidiaries are third-party beneficiaries of these Terms and may enforce them against you.</li>
+    </ul>
+
+    <h2 id="contact">17. Contact</h2>
+    <p>Tomaz Ovsenjak sp.<br/>
+    Ljubljana, Slovenia<br/>
+    <a href="mailto:tomazovsenjak7@gmail.com">tomazovsenjak7@gmail.com</a></p>
+
+  </div>
+</article>
+
+<footer>
+  <div class="container wide foot-row">
+    <span>© 2026 SunTan</span>
+    <div>
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="support.html">Support</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
