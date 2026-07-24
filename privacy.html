@@ -185,7 +185,7 @@
   <div class="container">
     <span class="eyebrow">Legal</span>
     <h1>Privacy Policy</h1>
-    <p class="meta">Effective date: 28 April 2026 · Last updated: 28 April 2026</p>
+    <p class="meta">Effective date: 28 April 2026 · Last updated: 24 July 2026</p>
   </div>
 </section>
 
@@ -203,6 +203,7 @@
       <ol>
         <li><a href="#who">Who we are</a></li>
         <li><a href="#what">Data we collect</a></li>
+        <li><a href="#face">Camera, photos &amp; face data</a></li>
         <li><a href="#why">How we use data</a></li>
         <li><a href="#legal">Legal basis (GDPR)</a></li>
         <li><a href="#share">Sharing &amp; processors</a></li>
@@ -243,9 +244,14 @@
           <td>On your device; optionally written to Apple Health with your permission</td>
         </tr>
         <tr>
+          <td>Camera &amp; photos (face data)</td>
+          <td>Skin-scan photo for the skin-type estimate; optional tanning progress photos</td>
+          <td>On your device only — never uploaded to us or any third party</td>
+        </tr>
+        <tr>
           <td>Device &amp; usage</td>
-          <td>App version, crash logs, anonymous feature usage</td>
-          <td>Apple analytics &amp; our error monitoring (aggregated)</td>
+          <td>App version, anonymous feature usage &amp; onboarding events</td>
+          <td>Apple App Analytics &amp; PostHog (anonymous)</td>
         </tr>
         <tr>
           <td>Subscription</td>
@@ -260,9 +266,33 @@
       </tbody>
     </table>
 
-    <p>We do not collect contacts, photos, microphone, calendar, browsing history, or precise advertising identifiers. We do not use your data to build advertising profiles.</p>
+    <p>We do not collect contacts, microphone, calendar or browsing history, and we do not use precise advertising identifiers or build advertising profiles. Camera photos are handled only as described in <a href="#face">Camera, photos &amp; face data</a> below and never leave your device.</p>
 
-    <h2 id="why">3. How we use data</h2>
+    <h2 id="face">3. Camera, photos &amp; face data</h2>
+    <p>Two optional features let you take pictures of your face and skin: a one-time <strong>skin scan</strong> during onboarding (to estimate your Fitzpatrick skin type) and optional <strong>progress photos</strong> you can attach to a tanning session to track your tan over time. Apple classifies these images as <em>face data</em>. Here is exactly how they are handled.</p>
+
+    <div class="callout">
+      <strong>In short:</strong> all face data is processed and stored only on your device. It is never uploaded to us or shared with any third party, and it is deleted when you remove the photo or uninstall the App.
+    </div>
+
+    <h3>How it is processed, and where</h3>
+    <ul>
+      <li>Face data is <strong>captured and processed entirely on your device</strong>. The skin scan uses Apple's on-device image processing to compute an <em>average skin colour</em>, which becomes a skin-type estimate. We do <strong>not</strong> create a facial-recognition template, face map or other biometric identifier, and we do not use TrueDepth or depth data.</li>
+      <li>Face data is used only for those two purposes — estimating your skin type and letting you review your own progress photos. It is never used to identify you.</li>
+      <li>You can skip the camera entirely and complete the skin-type estimate with a short questionnaire instead.</li>
+    </ul>
+
+    <h3>Whether face data is retained, for how long, and why</h3>
+    <ul>
+      <li>The skin-scan photo and any progress photos are stored <strong>only on your device</strong>, in the App's private storage. They are never transmitted to us or to any third party, because we operate no server that could receive them.</li>
+      <li>We impose <strong>no server-side retention period</strong> because we never receive this data — it remains entirely under your control. Photos are kept only for as long as you choose to keep them, so that you can view your skin profile and progress over time.</li>
+      <li>Face data is <strong>permanently deleted</strong> when you delete the photo within the App or uninstall SunTan. It is never stored indefinitely on any server, and no server-side copy exists.</li>
+    </ul>
+
+    <h3>Sharing face data with third parties</h3>
+    <p><strong>We do not share face data with any third party.</strong> Our analytics provider (PostHog) receives only anonymous, non-image usage events, and our subscription provider (RevenueCat) receives only your subscription status. Neither receives your photos or any face data. Because no third party receives face data, no third party stores it.</p>
+
+    <h2 id="why">4. How we use data</h2>
     <ul>
       <li><strong>Run the App.</strong> Calculate safe-exposure windows, build routines, send local notifications, show the UV forecast for your area.</li>
       <li><strong>Improve quality.</strong> Diagnose crashes and understand which features are useful (in aggregate, never identifying you personally).</li>
@@ -271,7 +301,7 @@
       <li><strong>Legal compliance.</strong> Comply with applicable laws and respond to lawful requests.</li>
     </ul>
 
-    <h2 id="legal">4. Legal basis (GDPR)</h2>
+    <h2 id="legal">5. Legal basis (GDPR)</h2>
     <p>If you are in the European Economic Area, the United Kingdom or Switzerland, our legal basis for processing depends on the purpose:</p>
     <ul>
       <li><strong>Contract</strong> — to provide the App you asked us to provide.</li>
@@ -280,42 +310,43 @@
       <li><strong>Legal obligation</strong> — when we must keep certain records (e.g. tax, payments).</li>
     </ul>
 
-    <h2 id="share">5. Sharing &amp; processors</h2>
+    <h2 id="share">6. Sharing &amp; processors</h2>
     <p>We do not sell personal data. We share limited data with vetted service providers who process it only on our instructions:</p>
     <ul>
-      <li><strong>Apple</strong> — App Store, in-app purchases, push notifications, App Analytics, iCloud (when you opt in).</li>
+      <li><strong>Apple</strong> — App Store, in-app purchases, push notifications, App Analytics, iCloud (when you opt in), and Apple WeatherKit for the UV index &amp; weather at your approximate location.</li>
       <li><strong>RevenueCat</strong> — subscription management.</li>
-      <li><strong>Sentry</strong> — crash and error monitoring (no personal content; stack traces only).</li>
-      <li><strong>OpenWeather / national meteorological services</strong> — to fetch UV and weather for your approximate location.</li>
+      <li><strong>PostHog</strong> — anonymous product analytics (feature usage and onboarding events; no photos, no face data).</li>
       <li><strong>Email provider</strong> — to receive and reply to your support emails.</li>
     </ul>
+    <p><strong>None of the processors above ever receive your camera photos or face data</strong>, which stay only on your device.</p>
     <p>We may also disclose information when required by law, to protect our rights, or in connection with a corporate transaction (with notice where feasible).</p>
 
-    <h2 id="retain">6. Retention</h2>
+    <h2 id="retain">7. Retention</h2>
     <ul>
       <li><strong>On-device data</strong> stays as long as the app is installed; you can delete it any time from Settings → Reset.</li>
+      <li><strong>Camera photos &amp; face data</strong> stay only on your device and are permanently deleted when you remove the photo or uninstall the App. We never receive or store them.</li>
       <li><strong>Crash and aggregate analytics</strong> are kept up to 13 months in pseudonymous form.</li>
       <li><strong>Subscription records</strong> are retained as long as required by tax and accounting law.</li>
       <li><strong>Support emails</strong> are kept for up to 24 months after the last reply.</li>
     </ul>
 
-    <h2 id="rights">7. Your rights</h2>
+    <h2 id="rights">8. Your rights</h2>
     <p>Depending on where you live, you may have rights to access, correct, delete or export your data, to object to or restrict certain processing, and to lodge a complaint with a data-protection authority. To exercise these rights, email <a href="mailto:tomazovsenjak7@gmail.com">tomazovsenjak7@gmail.com</a>. Most data lives on your device — you can delete it instantly from Settings → Reset, or by removing the App.</p>
     <p>California residents have additional rights under the CCPA/CPRA, including the right to know and the right to delete. We do not "sell" or "share" personal information as those terms are defined under California law.</p>
 
-    <h2 id="security">8. Security</h2>
+    <h2 id="security">9. Security</h2>
     <p>We use TLS in transit, hardened cloud infrastructure, and the principle of least privilege. No system is perfectly secure, but we work hard to protect your data and will notify you of any incident that legally requires notification.</p>
 
-    <h2 id="children">9. Children</h2>
+    <h2 id="children">10. Children</h2>
     <p>SunTan is not directed to children under 13 (or the equivalent minimum age in your jurisdiction). We do not knowingly collect personal information from children. If you believe a child has provided us with personal data, contact us and we will delete it.</p>
 
-    <h2 id="intl">10. International transfers</h2>
+    <h2 id="intl">11. International transfers</h2>
     <p>Some of our processors are based outside the EEA/UK. Where required, we rely on the European Commission's Standard Contractual Clauses (or equivalent) to safeguard transfers.</p>
 
-    <h2 id="changes">11. Changes to this policy</h2>
+    <h2 id="changes">12. Changes to this policy</h2>
     <p>We may update this Privacy Policy from time to time. We will update the "Last updated" date above and, where the change is material, notify you in-app or by email before it takes effect.</p>
 
-    <h2 id="contact">12. Contact</h2>
+    <h2 id="contact">13. Contact</h2>
     <p>Tomaz Ovsenjak sp.<br/>
     Ljubljana, Slovenia<br/>
     <a href="mailto:tomazovsenjak7@gmail.com">tomazovsenjak7@gmail.com</a></p>
